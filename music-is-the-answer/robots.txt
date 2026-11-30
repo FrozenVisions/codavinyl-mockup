@@ -1,0 +1,31 @@
+User-Agent: *
+Allow: /
+Disallow: /admin
+Disallow: /api/
+
+User-Agent: GPTBot
+User-Agent: OAI-SearchBot
+User-Agent: ChatGPT-User
+User-Agent: ClaudeBot
+User-Agent: Claude-User
+User-Agent: Claude-SearchBot
+User-Agent: anthropic-ai
+User-Agent: PerplexityBot
+User-Agent: Perplexity-User
+User-Agent: Google-Extended
+User-Agent: Applebot-Extended
+User-Agent: Amazonbot
+User-Agent: Bytespider
+User-Agent: CCBot
+User-Agent: Meta-ExternalAgent
+User-Agent: cohere-ai
+User-Agent: DuckAssistBot
+User-Agent: MistralAI-User
+Allow: /
+Disallow: /shop
+Disallow: /record
+Disallow: /catalogue.json
+Disallow: /admin
+Disallow: /api/
+
+Sitemap: https://frozenvisions.github.io/codavinyl-mockup/music-is-the-answer/sitemap.xml
