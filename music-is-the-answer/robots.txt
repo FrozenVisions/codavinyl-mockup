@@ -2,7 +2,6 @@ User-Agent: *
 Allow: /
 Disallow: /admin
 Disallow: /api/
-Disallow: /checkout
 
 User-Agent: GPTBot
 User-Agent: OAI-SearchBot
@@ -26,7 +25,6 @@ Allow: /
 Disallow: /shop
 Disallow: /record
 Disallow: /catalogue.json
-Disallow: /checkout
 Disallow: /admin
 Disallow: /api/
 
