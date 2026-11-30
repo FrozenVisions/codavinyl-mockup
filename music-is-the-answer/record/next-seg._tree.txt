@@ -1,8 +1,8 @@
-:HL["/codavinyl-mockup/music-is-the-answer/next-assets/static/chunks/1ik3l9bj1u5oh.css","style"]
+:HL["/codavinyl-mockup/music-is-the-answer/next-assets/static/chunks/1jq_j4tjzi1-p.css","style"]
 :HL["/codavinyl-mockup/music-is-the-answer/next-assets/static/media/07c7676b89ed2778-s.p.2bn3s6zvc0dyp.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/codavinyl-mockup/music-is-the-answer/next-assets/static/media/0d00cc5c80de2a76-s.p.1dq60b0t6ypm0.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/codavinyl-mockup/music-is-the-answer/next-assets/static/media/0fc967cca4b01637-s.p.12zymgsojk14i.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/codavinyl-mockup/music-is-the-answer/brand/brum-reseller-avatar-160.jpg","image"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"record","h":64,"c":"$Q2"}]]
-0:{"b":"u5QzdsseVbT0CP2s82wWS","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"lU9fM0iwo67xefxWvQHNi","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
