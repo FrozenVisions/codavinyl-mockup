@@ -1,0 +1,6 @@
+:HL["/codavinyl-mockup/music-is-the-answer/next-assets/static/chunks/2od27xkzm5dv_.css","style"]
+:HL["/codavinyl-mockup/music-is-the-answer/next-assets/static/media/07c7676b89ed2778-s.p.2bn3s6zvc0dyp.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/codavinyl-mockup/music-is-the-answer/next-assets/static/media/a180f7dc2e9f5b7d-s.p.1ewykk74tw0il.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"record","h":64,"c":"$Q2"}]]
+0:{"b":"-DR1Xe2hkw41tuiKnCLvL","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
