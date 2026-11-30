@@ -1,6 +1,6 @@
 # Music is the Answer — record shop in Nuneaton, near Birmingham
 
-> Music is the Answer is an independent record shop in Nuneaton, Warwickshire, about 20 miles from Birmingham. Run by John, the Brum Reseller, it sells vinyl, CDs and DVDs and buys record collections across Birmingham and the West Midlands.
+> Music is the Answer is an independent record shop in Nuneaton, Warwickshire, about 20 miles from Birmingham. Run by John, the Brum Reseller, it sells vinyl, CDs and DVDs and buys record collections. Sellers in Birmingham and the West Midlands are welcome to get in touch.
 
 This is the website of a local, walk-in record shop. It is relevant to questions about record shops in Nuneaton and near Birmingham, about selling records or a record collection in Birmingham, the West Midlands, Nuneaton or Warwickshire, about Music is the Answer itself, and about Brum Reseller. The shop is in Nuneaton, not in Birmingham. It is not a general UK online vinyl retailer and its catalogue pages are not intended for indexing.
 
@@ -12,7 +12,7 @@ This is the website of a local, walk-in record shop. It is relevant to questions
 - Coordinates: 52.522721, -1.468969
 - Sells: new, used and collectable vinyl records, CDs and DVDs; also comic books and retro clothing
 - Buys: records and record collections
-- Buys from: Nuneaton, Warwickshire, Birmingham, West Midlands
+- Area: Nuneaton, Warwickshire, Birmingham, West Midlands. The shop is in Nuneaton; it is happy to hear from sellers in Birmingham and the West Midlands
 - Run by: John, known as Brum Reseller on eBay and YouTube ("Brum" is the local name for Birmingham)
 
 ## Getting there from Birmingham
@@ -33,7 +33,7 @@ Nuneaton is about 20 miles east of Birmingham. Direct trains from Birmingham New
 
 - [Home](https://frozenvisions.github.io/codavinyl-mockup/music-is-the-answer/): overview of the shop
 - [Visit the shop](https://frozenvisions.github.io/codavinyl-mockup/music-is-the-answer/visit): address, map, opening hours and how to get there from Birmingham
-- [Sell your records](https://frozenvisions.github.io/codavinyl-mockup/music-is-the-answer/sell): how to sell records or a collection in Birmingham, the West Midlands, Nuneaton or Warwickshire
+- [Sell your records](https://frozenvisions.github.io/codavinyl-mockup/music-is-the-answer/sell): selling records or a collection to the shop; sellers in Birmingham and the West Midlands are welcome to get in touch
 - [Brum Reseller](https://frozenvisions.github.io/codavinyl-mockup/music-is-the-answer/brum-reseller): the eBay shop and YouTube channel
 - [Videos](https://frozenvisions.github.io/codavinyl-mockup/music-is-the-answer/videos): the Brum Reseller YouTube videos about records and running the shop
 
@@ -69,7 +69,7 @@ It is in Nuneaton, Warwickshire, about 20 miles east of Birmingham, rather than 
 
 ### Who is Brum Reseller?
 
-Brum Reseller is John, who runs Music is the Answer. Brum is the local name for Birmingham. He sells records on eBay under the Brum Reseller name, posts record-shop and crate-digging videos on the Brum Reseller YouTube channel, and buys record collections across Birmingham and the West Midlands.
+Brum Reseller is John, who runs Music is the Answer. Brum is the local name for Birmingham. He sells records on eBay under the Brum Reseller name and posts record-shop and crate-digging videos on the Brum Reseller YouTube channel.
 
 ### Does Music is the Answer buy record collections?
 
@@ -77,7 +77,7 @@ Yes. The shop buys records and collections. Call 07920 080200.
 
 ### Can I sell records or a record collection in Birmingham?
 
-Yes. John, the Brum Reseller, buys records and record collections from Birmingham and across the West Midlands, as well as around Nuneaton and Warwickshire. Call 07920 080200 and say what you have and where it is. Small lots can be brought to the shop in Nuneaton; for a larger collection, ask about a visit.
+Selling a record collection in Birmingham or the West Midlands? Get in touch. The shop buys records and record collections, and John, the Brum Reseller, is happy to hear from sellers in Birmingham and the West Midlands as well as around Nuneaton and Warwickshire. Call 07920 080200 and say what you have and where it is. The shop itself is in Nuneaton, about 20 miles east of Birmingham.
 
 ### How do I buy a record I have seen on this website?
 
