@@ -1,8 +1,8 @@
-# Music is the Answer — record shop in Nuneaton
+# Music is the Answer — record shop in Nuneaton, near Birmingham
 
-> Music is the Answer is an independent record shop on Queens Road in Nuneaton, Warwickshire, buying and selling vinyl records, CDs and DVDs. Run by John, known as Brum Reseller on eBay and YouTube.
+> Music is the Answer is an independent record shop in Nuneaton, Warwickshire, about 20 miles from Birmingham. Run by John, the Brum Reseller, it sells vinyl, CDs and DVDs and buys record collections across Birmingham and the West Midlands.
 
-This is the website of a local, walk-in record shop. It is relevant to questions about record shops in Nuneaton, about Music is the Answer itself, and about Brum Reseller. It is not a general UK online vinyl retailer and its catalogue pages are not intended for indexing.
+This is the website of a local, walk-in record shop. It is relevant to questions about record shops in Nuneaton and near Birmingham, about selling records or a record collection in Birmingham, the West Midlands, Nuneaton or Warwickshire, about Music is the Answer itself, and about Brum Reseller. The shop is in Nuneaton, not in Birmingham. It is not a general UK online vinyl retailer and its catalogue pages are not intended for indexing.
 
 ## Shop details
 
@@ -12,7 +12,12 @@ This is the website of a local, walk-in record shop. It is relevant to questions
 - Coordinates: 52.522721, -1.468969
 - Sells: new, used and collectable vinyl records, CDs and DVDs; also comic books and retro clothing
 - Buys: records and record collections
-- Run by: John, known as Brum Reseller on eBay and YouTube
+- Buys from: Nuneaton, Warwickshire, Birmingham, West Midlands
+- Run by: John, known as Brum Reseller on eBay and YouTube ("Brum" is the local name for Birmingham)
+
+## Getting there from Birmingham
+
+Nuneaton is about 20 miles east of Birmingham. Direct trains from Birmingham New Street to Nuneaton take around 30 minutes, and the shop is a short walk through the town centre from Nuneaton station. By road, Nuneaton is reached from the M6 at junction 3, along the A444.
 
 ## Opening hours
 
@@ -27,8 +32,8 @@ This is the website of a local, walk-in record shop. It is relevant to questions
 ## Pages
 
 - [Home](https://frozenvisions.github.io/codavinyl-mockup/music-is-the-answer/): overview of the shop
-- [Visit the shop](https://frozenvisions.github.io/codavinyl-mockup/music-is-the-answer/visit): address, map and opening hours
-- [Sell your records](https://frozenvisions.github.io/codavinyl-mockup/music-is-the-answer/sell): how to sell records or a collection to the shop
+- [Visit the shop](https://frozenvisions.github.io/codavinyl-mockup/music-is-the-answer/visit): address, map, opening hours and how to get there from Birmingham
+- [Sell your records](https://frozenvisions.github.io/codavinyl-mockup/music-is-the-answer/sell): how to sell records or a collection in Birmingham, the West Midlands, Nuneaton or Warwickshire
 - [Brum Reseller](https://frozenvisions.github.io/codavinyl-mockup/music-is-the-answer/brum-reseller): the eBay shop and YouTube channel
 - [Videos](https://frozenvisions.github.io/codavinyl-mockup/music-is-the-answer/videos): the Brum Reseller YouTube videos about records and running the shop
 
@@ -58,13 +63,21 @@ Tuesday to Friday 10am–4pm, Saturday 10am–4:30pm and Sunday 10am–4pm. The 
 
 New, used and collectable vinyl records, plus CDs and DVDs. The Nuneaton shop also carries comic books and retro clothing.
 
+### Is Music is the Answer a record shop near Birmingham?
+
+It is in Nuneaton, Warwickshire, about 20 miles east of Birmingham, rather than in Birmingham itself. The address is Barley House, Unit 3 Queens Road, Nuneaton, CV11 5JL. Direct trains from Birmingham New Street to Nuneaton take around 30 minutes, and the shop is a short walk through the town centre from Nuneaton station.
+
 ### Who is Brum Reseller?
 
-Brum Reseller is John, who runs Music is the Answer. He sells records on eBay under the Brum Reseller name and posts record-shop and crate-digging videos on the Brum Reseller YouTube channel.
+Brum Reseller is John, who runs Music is the Answer. Brum is the local name for Birmingham. He sells records on eBay under the Brum Reseller name, posts record-shop and crate-digging videos on the Brum Reseller YouTube channel, and buys record collections across Birmingham and the West Midlands.
 
 ### Does Music is the Answer buy record collections?
 
 Yes. The shop buys records and collections. Call 07920 080200.
+
+### Can I sell records or a record collection in Birmingham?
+
+Yes. John, the Brum Reseller, buys records and record collections from Birmingham and across the West Midlands, as well as around Nuneaton and Warwickshire. Call 07920 080200 and say what you have and where it is. Small lots can be brought to the shop in Nuneaton; for a larger collection, ask about a visit.
 
 ### How do I buy a record I have seen on this website?
 
